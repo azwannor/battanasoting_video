@@ -1,0 +1,12 @@
+node_modules/
+remotion-starter/node_modules/
+remotion-starter/out/
+remotion-starter/public/vo/
+remotion-starter/public/motion/*.png
+remotion-starter/public/sfx/lofi-bed.wav
+.venv/
+.DS_Store
+*.log
+.env
+.env.*
+/tmp/

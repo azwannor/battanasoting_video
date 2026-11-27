@@ -1,0 +1,32 @@
+{
+  "name": "battanasoting-video-starter",
+  "version": "1.0.0",
+  "description": "Faceless Motion v4/v5 Video Starter powered by Remotion & battanasoting-video",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render DemoExplainer out/demo-clean.mp4 --crf=16",
+    "render:bgm": "remotion render DemoExplainerBgm out/demo-bgm.mp4 --crf=16",
+    "verify-stills": "node ../scripts/verify-stills.mjs DemoExplainer 40,155,280,385,495"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.543",
+    "@remotion/google-fonts": "^4.0.543",
+    "@remotion/media": "^4.0.543",
+    "@remotion/shapes": "^4.0.543",
+    "@remotion/tailwind-v4": "^4.0.543",
+    "@remotion/transitions": "^4.0.543",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.543"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.9",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "engine": "sample",
+  "totalVoSec": 15.0,
+  "segments": [
+    { "id": "01_hook", "file": null, "durationSec": 3.8, "caption": "Hook Simulasi" },
+    { "id": "02_problem", "file": null, "durationSec": 4.0, "caption": "Problem & Solusi" },
+    { "id": "03_timeline", "file": null, "durationSec": 4.2, "caption": "Timeline & Spec" },
+    { "id": "04_cta", "file": null, "durationSec": 3.0, "caption": "Call To Action" }
+  ]
+}

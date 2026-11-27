@@ -1,0 +1,9 @@
+battanasoting-video
+Copyright 2026 Nor Azwan (battana) — MIT License (starter kit, Remotion components, workflow skills & scripts).
+
+External Tools & Upstream Attribution (installed separately via scripts/setup.sh):
+- rea-video (https://github.com/JuneYaooo/rea-video)
+  Copyright 2026 JuneYaooo — Licensed under Apache License, Version 2.0.
+  Used as the external CLI engine invoked by the `battanacandadu` skill.
+- Remotion (https://www.remotion.dev) — React-based programmatic video rendering framework.
+- VoiceStudio (https://github.com/debpalash/voicestudio / k2-fsa/OmniVoice) — optional local TTS engine used in the voiceover pipeline.
